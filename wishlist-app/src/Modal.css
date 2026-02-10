@@ -1,0 +1,8 @@
+*{
+    text-align: center;
+    font-family: myFont;
+}
+@font-face{
+    font-family: "myFont";
+    src: url(Telma-Variable.ttf);
+}
